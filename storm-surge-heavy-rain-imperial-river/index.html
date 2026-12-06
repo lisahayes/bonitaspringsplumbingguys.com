@@ -177,7 +177,7 @@
 <h2>What This Means for Plumbing Specifically</h2>
 <p>Beyond the obvious risk of water entering a home directly, rising water tables during these events put pressure on <a href="/septic-tank-pumping/">septic systems</a> and can cause sewer backups. The ground itself becomes saturated and has nowhere to absorb additional water. Backflow valves that prevent sewage from being pushed back into a home become more important in these conditions than they are during a typical dry-season plumbing issue.</p>
 <h2>What Homeowners in This Area Can Actually Do</h2>
-<p>Knowing your home's specific flood history and elevation relative to the river matters more here than in most of Bonita Springs. A functioning backflow valve and sump pump are worth more in this part of the city than almost anywhere else in the service area. If your home is on private well and septic, understanding how the system handles a high water table, and having it inspected before hurricane season, is worth the time given the added risk this area carries. If water does get in despite the prep, our  team handles the cleanup and repair together.</p>
+<p>Knowing your home's specific flood history and elevation relative to the river matters more here than in most of Bonita Springs. A functioning backflow valve and sump pump are worth more in this part of the city than almost anywhere else in the service area. If your home is on private well and septic, understanding how the system handles a high water table, and having it inspected before hurricane season, is worth the time given the added risk this area carries. If water does get in despite the prep, our team handles the cleanup and repair together.</p>
 <table class="data-table">
 <thead><tr><th>Risk Factor</th><th>Why It Matters Near the River</th></tr></thead>
 <tbody>
@@ -261,8 +261,8 @@
 </div>
 <div class="footer-bottom">
 <div class="container">
-      © 2026 Bonita Springs Plumbing Guys. All rights reserved.
-    </div>
+ © 2026 Bonita Springs Plumbing Guys. All rights reserved.
+ </div>
 </div>
 <p class="policy-disclosure" style="font-size:12px;opacity:.75;margin-top:14px;grid-column:1/-1">Disclosure: Bonita Springs Plumbing Guys may receive compensation for calls and referrals connected through this website.</p></footer>
 <div class="mobile-sticky-cta">
@@ -270,65 +270,65 @@
 </div>
 <script>
 (function () {
-  var toggle = document.getElementById('nav-toggle');
-  var nav = document.getElementById('main-nav');
-  if (!toggle || !nav) return;
+ var toggle = document.getElementById('nav-toggle');
+ var nav = document.getElementById('main-nav');
+ if (!toggle || !nav) return;
 
-  function closeMenu() {
-    nav.classList.remove('nav-open');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open menu');
-  }
-  function openMenu() {
-    nav.classList.add('nav-open');
-    toggle.setAttribute('aria-expanded', 'true');
-    toggle.setAttribute('aria-label', 'Close menu');
-  }
-  toggle.addEventListener('click', function () {
-    if (nav.classList.contains('nav-open')) { closeMenu(); } else { openMenu(); }
-  });
+ function closeMenu() {
+ nav.classList.remove('nav-open');
+ toggle.setAttribute('aria-expanded', 'false');
+ toggle.setAttribute('aria-label', 'Open menu');
+ }
+ function openMenu() {
+ nav.classList.add('nav-open');
+ toggle.setAttribute('aria-expanded', 'true');
+ toggle.setAttribute('aria-label', 'Close menu');
+ }
+ toggle.addEventListener('click', function () {
+ if (nav.classList.contains('nav-open')) { closeMenu(); } else { openMenu(); }
+ });
 
-  // Dropdown toggles (Services / Locations) - tap to expand on mobile
-  var dropdownToggles = nav.querySelectorAll('.dropdown-toggle');
-  dropdownToggles.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var li = btn.closest('.has-dropdown');
-      var isOpen = li.classList.contains('dropdown-open');
-      nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (openLi) {
-        if (openLi !== li) {
-          openLi.classList.remove('dropdown-open');
-          openLi.querySelector('.dropdown-toggle').setAttribute('aria-expanded', 'false');
-        }
-      });
-      li.classList.toggle('dropdown-open', !isOpen);
-      btn.setAttribute('aria-expanded', String(!isOpen));
-    });
-  });
+ // Dropdown toggles (Services / Locations) - tap to expand on mobile
+ var dropdownToggles = nav.querySelectorAll('.dropdown-toggle');
+ dropdownToggles.forEach(function (btn) {
+ btn.addEventListener('click', function () {
+ var li = btn.closest('.has-dropdown');
+ var isOpen = li.classList.contains('dropdown-open');
+ nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (openLi) {
+ if (openLi !== li) {
+ openLi.classList.remove('dropdown-open');
+ openLi.querySelector('.dropdown-toggle').setAttribute('aria-expanded', 'false');
+ }
+ });
+ li.classList.toggle('dropdown-open', !isOpen);
+ btn.setAttribute('aria-expanded', String(!isOpen));
+ });
+ });
 
-  // Close mobile menu when a plain nav link is tapped (not a dropdown toggle)
-  nav.querySelectorAll('.main-nav > ul > li > a').forEach(function (link) {
-    link.addEventListener('click', function () {
-      if (window.innerWidth <= 768) closeMenu();
-    });
-  });
-  nav.querySelectorAll('.dropdown a').forEach(function (link) {
-    link.addEventListener('click', closeMenu);
-  });
+ // Close mobile menu when a plain nav link is tapped (not a dropdown toggle)
+ nav.querySelectorAll('.main-nav > ul > li > a').forEach(function (link) {
+ link.addEventListener('click', function () {
+ if (window.innerWidth <= 768) closeMenu();
+ });
+ });
+ nav.querySelectorAll('.dropdown a').forEach(function (link) {
+ link.addEventListener('click', closeMenu);
+ });
 
-  // Close on Escape
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closeMenu();
-  });
+ // Close on Escape
+ document.addEventListener('keydown', function (e) {
+ if (e.key === 'Escape') closeMenu();
+ });
 
-  // Reset mobile-only state when resizing back to desktop
-  window.addEventListener('resize', function () {
-    if (window.innerWidth > 768) {
-      closeMenu();
-      nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (li) {
-        li.classList.remove('dropdown-open');
-      });
-    }
-  });
+ // Reset mobile-only state when resizing back to desktop
+ window.addEventListener('resize', function () {
+ if (window.innerWidth > 768) {
+ closeMenu();
+ nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (li) {
+ li.classList.remove('dropdown-open');
+ });
+ }
+ });
 })();
 </script>
 </body>

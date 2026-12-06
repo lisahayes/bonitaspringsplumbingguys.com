@@ -241,7 +241,7 @@
 </details>
 <details class="faq-item">
 <summary>Can a water heater problem cause water damage?</summary>
-<p class="faq-answer">Yes. A failing tank or a burst fitting can release a large volume of water quickly, especially in a garage or utility closet. If you notice pooling water or a swollen tank, shutting off the water supply and calling for  right away limits the damage.</p>
+<p class="faq-answer">Yes. A failing tank or a burst fitting can release a large volume of water quickly, especially in a garage or utility closet. If you notice pooling water or a swollen tank, shutting off the water supply and calling for right away limits the damage.</p>
 </details>
 </div>
 </section>
@@ -296,8 +296,8 @@
 </div>
 <div class="footer-bottom">
 <div class="container">
-      © 2026 Bonita Springs Plumbing Guys. All rights reserved.
-    </div>
+ © 2026 Bonita Springs Plumbing Guys. All rights reserved.
+ </div>
 </div>
 <p class="policy-disclosure" style="font-size:12px;opacity:.75;margin-top:14px;grid-column:1/-1">Disclosure: Bonita Springs Plumbing Guys may receive compensation for calls and referrals connected through this website.</p></footer>
 <div class="mobile-sticky-cta">
@@ -305,65 +305,65 @@
 </div>
 <script>
 (function () {
-  var toggle = document.getElementById('nav-toggle');
-  var nav = document.getElementById('main-nav');
-  if (!toggle || !nav) return;
+ var toggle = document.getElementById('nav-toggle');
+ var nav = document.getElementById('main-nav');
+ if (!toggle || !nav) return;
 
-  function closeMenu() {
-    nav.classList.remove('nav-open');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open menu');
-  }
-  function openMenu() {
-    nav.classList.add('nav-open');
-    toggle.setAttribute('aria-expanded', 'true');
-    toggle.setAttribute('aria-label', 'Close menu');
-  }
-  toggle.addEventListener('click', function () {
-    if (nav.classList.contains('nav-open')) { closeMenu(); } else { openMenu(); }
-  });
+ function closeMenu() {
+ nav.classList.remove('nav-open');
+ toggle.setAttribute('aria-expanded', 'false');
+ toggle.setAttribute('aria-label', 'Open menu');
+ }
+ function openMenu() {
+ nav.classList.add('nav-open');
+ toggle.setAttribute('aria-expanded', 'true');
+ toggle.setAttribute('aria-label', 'Close menu');
+ }
+ toggle.addEventListener('click', function () {
+ if (nav.classList.contains('nav-open')) { closeMenu(); } else { openMenu(); }
+ });
 
-  // Dropdown toggles (Services / Locations) - tap to expand on mobile
-  var dropdownToggles = nav.querySelectorAll('.dropdown-toggle');
-  dropdownToggles.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var li = btn.closest('.has-dropdown');
-      var isOpen = li.classList.contains('dropdown-open');
-      nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (openLi) {
-        if (openLi !== li) {
-          openLi.classList.remove('dropdown-open');
-          openLi.querySelector('.dropdown-toggle').setAttribute('aria-expanded', 'false');
-        }
-      });
-      li.classList.toggle('dropdown-open', !isOpen);
-      btn.setAttribute('aria-expanded', String(!isOpen));
-    });
-  });
+ // Dropdown toggles (Services / Locations) - tap to expand on mobile
+ var dropdownToggles = nav.querySelectorAll('.dropdown-toggle');
+ dropdownToggles.forEach(function (btn) {
+ btn.addEventListener('click', function () {
+ var li = btn.closest('.has-dropdown');
+ var isOpen = li.classList.contains('dropdown-open');
+ nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (openLi) {
+ if (openLi !== li) {
+ openLi.classList.remove('dropdown-open');
+ openLi.querySelector('.dropdown-toggle').setAttribute('aria-expanded', 'false');
+ }
+ });
+ li.classList.toggle('dropdown-open', !isOpen);
+ btn.setAttribute('aria-expanded', String(!isOpen));
+ });
+ });
 
-  // Close mobile menu when a plain nav link is tapped (not a dropdown toggle)
-  nav.querySelectorAll('.main-nav > ul > li > a').forEach(function (link) {
-    link.addEventListener('click', function () {
-      if (window.innerWidth <= 768) closeMenu();
-    });
-  });
-  nav.querySelectorAll('.dropdown a').forEach(function (link) {
-    link.addEventListener('click', closeMenu);
-  });
+ // Close mobile menu when a plain nav link is tapped (not a dropdown toggle)
+ nav.querySelectorAll('.main-nav > ul > li > a').forEach(function (link) {
+ link.addEventListener('click', function () {
+ if (window.innerWidth <= 768) closeMenu();
+ });
+ });
+ nav.querySelectorAll('.dropdown a').forEach(function (link) {
+ link.addEventListener('click', closeMenu);
+ });
 
-  // Close on Escape
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closeMenu();
-  });
+ // Close on Escape
+ document.addEventListener('keydown', function (e) {
+ if (e.key === 'Escape') closeMenu();
+ });
 
-  // Reset mobile-only state when resizing back to desktop
-  window.addEventListener('resize', function () {
-    if (window.innerWidth > 768) {
-      closeMenu();
-      nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (li) {
-        li.classList.remove('dropdown-open');
-      });
-    }
-  });
+ // Reset mobile-only state when resizing back to desktop
+ window.addEventListener('resize', function () {
+ if (window.innerWidth > 768) {
+ closeMenu();
+ nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (li) {
+ li.classList.remove('dropdown-open');
+ });
+ }
+ });
 })();
 </script>
 </body>

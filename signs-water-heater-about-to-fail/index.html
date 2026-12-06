@@ -177,7 +177,7 @@
 <h2>Inconsistent Temperature or Reduced Hot Water Supply</h2>
 <p>Water that starts hot and cools quickly, or never quite reaches the temperature it used to, points to a heating element or thermostat issue. Or scale buildup insulating the tank from its own heating source. This is a common call for us in <a href="/bonita-bay/">Bonita Bay</a> and <a href="/pelican-landing/">Pelican Landing</a> homes with tanks that have never been flushed. Scale from this area's hard water builds up steadily without regular maintenance.</p>
 <h2>Water Pooling Around the Base</h2>
-<p>Any standing water at the base of the tank is worth taking seriously. It usually means a failed drain valve, a loose fitting, or a crack in the tank itself. Most Bonita Springs homes keep their water heater in the garage. Even a small ongoing leak can go unnoticed there until it's caused real damage — the kind of situation our  team gets called for.</p>
+<p>Any standing water at the base of the tank is worth taking seriously. It usually means a failed drain valve, a loose fitting, or a crack in the tank itself. Most Bonita Springs homes keep their water heater in the garage. Even a small ongoing leak can go unnoticed there until it's caused real damage — the kind of situation our team gets called for.</p>
 <h2>The Unit Is Approaching or Past Ten Years Old</h2>
 <p>Most tank water heaters are rated for eight to twelve years under normal conditions. In Bonita Springs, with the combined effect of salt air and hard water, we often see units showing real wear closer to the eight-year mark rather than the full twelve. That's especially true in homes near the coast or in older neighborhoods like <a href="/imperial-shores/">Imperial Shores</a> with legacy plumbing. If your unit is approaching a decade old, it's worth having it <a href="/water-heater-replacement/">assessed for replacement</a> rather than waiting for a clear failure.</p>
 <table class="data-table">
@@ -263,8 +263,8 @@
 </div>
 <div class="footer-bottom">
 <div class="container">
-      © 2026 Bonita Springs Plumbing Guys. All rights reserved.
-    </div>
+ © 2026 Bonita Springs Plumbing Guys. All rights reserved.
+ </div>
 </div>
 <p class="policy-disclosure" style="font-size:12px;opacity:.75;margin-top:14px;grid-column:1/-1">Disclosure: Bonita Springs Plumbing Guys may receive compensation for calls and referrals connected through this website.</p></footer>
 <div class="mobile-sticky-cta">
@@ -272,65 +272,65 @@
 </div>
 <script>
 (function () {
-  var toggle = document.getElementById('nav-toggle');
-  var nav = document.getElementById('main-nav');
-  if (!toggle || !nav) return;
+ var toggle = document.getElementById('nav-toggle');
+ var nav = document.getElementById('main-nav');
+ if (!toggle || !nav) return;
 
-  function closeMenu() {
-    nav.classList.remove('nav-open');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open menu');
-  }
-  function openMenu() {
-    nav.classList.add('nav-open');
-    toggle.setAttribute('aria-expanded', 'true');
-    toggle.setAttribute('aria-label', 'Close menu');
-  }
-  toggle.addEventListener('click', function () {
-    if (nav.classList.contains('nav-open')) { closeMenu(); } else { openMenu(); }
-  });
+ function closeMenu() {
+ nav.classList.remove('nav-open');
+ toggle.setAttribute('aria-expanded', 'false');
+ toggle.setAttribute('aria-label', 'Open menu');
+ }
+ function openMenu() {
+ nav.classList.add('nav-open');
+ toggle.setAttribute('aria-expanded', 'true');
+ toggle.setAttribute('aria-label', 'Close menu');
+ }
+ toggle.addEventListener('click', function () {
+ if (nav.classList.contains('nav-open')) { closeMenu(); } else { openMenu(); }
+ });
 
-  // Dropdown toggles (Services / Locations) - tap to expand on mobile
-  var dropdownToggles = nav.querySelectorAll('.dropdown-toggle');
-  dropdownToggles.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var li = btn.closest('.has-dropdown');
-      var isOpen = li.classList.contains('dropdown-open');
-      nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (openLi) {
-        if (openLi !== li) {
-          openLi.classList.remove('dropdown-open');
-          openLi.querySelector('.dropdown-toggle').setAttribute('aria-expanded', 'false');
-        }
-      });
-      li.classList.toggle('dropdown-open', !isOpen);
-      btn.setAttribute('aria-expanded', String(!isOpen));
-    });
-  });
+ // Dropdown toggles (Services / Locations) - tap to expand on mobile
+ var dropdownToggles = nav.querySelectorAll('.dropdown-toggle');
+ dropdownToggles.forEach(function (btn) {
+ btn.addEventListener('click', function () {
+ var li = btn.closest('.has-dropdown');
+ var isOpen = li.classList.contains('dropdown-open');
+ nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (openLi) {
+ if (openLi !== li) {
+ openLi.classList.remove('dropdown-open');
+ openLi.querySelector('.dropdown-toggle').setAttribute('aria-expanded', 'false');
+ }
+ });
+ li.classList.toggle('dropdown-open', !isOpen);
+ btn.setAttribute('aria-expanded', String(!isOpen));
+ });
+ });
 
-  // Close mobile menu when a plain nav link is tapped (not a dropdown toggle)
-  nav.querySelectorAll('.main-nav > ul > li > a').forEach(function (link) {
-    link.addEventListener('click', function () {
-      if (window.innerWidth <= 768) closeMenu();
-    });
-  });
-  nav.querySelectorAll('.dropdown a').forEach(function (link) {
-    link.addEventListener('click', closeMenu);
-  });
+ // Close mobile menu when a plain nav link is tapped (not a dropdown toggle)
+ nav.querySelectorAll('.main-nav > ul > li > a').forEach(function (link) {
+ link.addEventListener('click', function () {
+ if (window.innerWidth <= 768) closeMenu();
+ });
+ });
+ nav.querySelectorAll('.dropdown a').forEach(function (link) {
+ link.addEventListener('click', closeMenu);
+ });
 
-  // Close on Escape
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closeMenu();
-  });
+ // Close on Escape
+ document.addEventListener('keydown', function (e) {
+ if (e.key === 'Escape') closeMenu();
+ });
 
-  // Reset mobile-only state when resizing back to desktop
-  window.addEventListener('resize', function () {
-    if (window.innerWidth > 768) {
-      closeMenu();
-      nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (li) {
-        li.classList.remove('dropdown-open');
-      });
-    }
-  });
+ // Reset mobile-only state when resizing back to desktop
+ window.addEventListener('resize', function () {
+ if (window.innerWidth > 768) {
+ closeMenu();
+ nav.querySelectorAll('.has-dropdown.dropdown-open').forEach(function (li) {
+ li.classList.remove('dropdown-open');
+ });
+ }
+ });
 })();
 </script>
 </body>
